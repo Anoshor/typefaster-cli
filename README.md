@@ -120,4 +120,4 @@ pass and a maintainer review is required before merge. Full guide:
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Crafted by **Anoshor Paul**.
+MIT — see [LICENSE](LICENSE).
