@@ -106,5 +106,5 @@ prefer feature branches. Branch from `main`; do not commit directly unless asked
 - **Two repos by design**: the code repo and the mandatory `homebrew-typefaster`
   tap (one formula file, auto-bumped by CI). The tap is not a second project to
   maintain.
-- The TUI footer credits "Anoshor Paul" intentionally; keep it.
+- No personal credit in the TUI/README by choice; authorship lives in LICENSE + package metadata only.
 - $0 hosting is a project goal — prefer free tiers; flag anything that adds cost.
