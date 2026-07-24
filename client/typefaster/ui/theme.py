@@ -3,10 +3,10 @@
 from __future__ import annotations
 
 # Semantic colors used by Rich renderables (widgets render their own text).
-CORRECT = "bold green"
-INCORRECT = "bold white on dark_red"
-PENDING = "grey42"
-CARET = "reverse"
+CORRECT = "bold bright_white"
+INCORRECT = "bold red underline"
+PENDING = "grey35"
+CARET = "black on yellow"
 ACCENT = "bold cyan"
 MUTED = "grey58"
 
@@ -47,23 +47,29 @@ OptionList {
 #race-wrap {
     width: 100%;
     height: 100%;
-    border: round $primary;
-    padding: 2 4;
+    border: none;
+    padding: 3 6;
+    align-horizontal: center;
 }
 
 LiveStats {
     height: 1;
-    color: $accent;
+    width: 100%;
+    max-width: 84;
+    color: $accent 60%;
     text-style: bold;
     padding-bottom: 1;
 }
 
 TypingField {
+    /* MonkeyType look: a centered reading column, no borders/chrome. */
     height: 1fr;
     min-height: 6;
-    padding: 2 2;
-    border-top: solid $primary-darken-2;
-    border-bottom: solid $primary-darken-2;
+    width: 100%;
+    max-width: 84;
+    padding: 3 2;
+    border: none;
+    content-align: center middle;
 }
 
 ProgressBars {
